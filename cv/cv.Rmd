@@ -33,7 +33,7 @@ tribble(
   "Master of Science - MSc, Urban Spatial Science (now Urban and Spatial Data Science)", "2025-2026", "University College London, Bartlett Centre for Advanced Spatial Analysis (CASA)", "London, U.K.", "Royal Geographical Society (with IBG) Accredited",
   "Master of Science - MSc, Urban Spatial Science (now Urban and Spatial Data Science)", "2025-2026", "University College London, Bartlett Centre for Advanced Spatial Analysis (CASA)", "London, U.K.", "Qualification awarded: Distinction",
   "Master of Science - MSc, Urban Spatial Science (now Urban and Spatial Data Science)", "2025-2026", "University College London, Bartlett Centre for Advanced Spatial Analysis (CASA)", "London, U.K.", "Dissertation: Assessing Spatial Equity in Multimodal Accessibility to Cooling-Effective Urban Green Spaces, A Case Study of London",
-  "Master of Science - MSc, Urban Spatial Science (now Urban and Spatial Data Science)", "2025-2026", "University College London, Bartlett Centre for Advanced Spatial Analysis (CASA)", "London, U.K.", "Specialised in spatial data science, with a strong foundation in urban systems theory and expertise in advanced quantitative methods and geospatial applications, including agent-based modelling, big data analytics, remote sensing and Earth observation. Developed technical and analytical capabilities to monitor and address complex urban challenges and inform numerical-evidence-based planning, policy, and decision-making.",
+  "Master of Science - MSc, Urban Spatial Science (now Urban and Spatial Data Science)", "2025-2026", "University College London, Bartlett Centre for Advanced Spatial Analysis (CASA)", "London, U.K.", "Specialising in spatial data science, with a strong foundation in urban systems theory and expertise in advanced quantitative methods and geospatial applications, including urban simulation, agent‑based modelling, big data analytics, and remote sensing and Earth observation. Developed technical and analytical capabilities to monitor and address complex urban challenges and inform evidence‑based planning, policy, and decision‑making.",
   
   "Bachelor of Science - BSc, Planning and Real Estate", "2022-2025", "University of Manchester", "Manchester, U.K.", "RICS Accredited, RTPI Partially (Spatial) Accredited", 
   "Bachelor of Science - BSc, Planning and Real Estate", "2022-2025", "University of Manchester", "Manchester, U.K.", "Qualification awarded: Second Class with Honours, Division One (2.1)", 
@@ -64,7 +64,7 @@ tribble(
 ```{r}
 tribble(
   ~Role, ~Year, ~Company, ~Where, ~Details,
-  "Graduate Transport Planner", "October 2026 - Present", "Stantec", "London, U.K.", "Transport planning",
+  "Graduate Transport Planner", "October 2026 - Present", "Stantec", "London, U.K.", "Contribute to transport planning for major infrastructure projects, including Nationally Significant Infrastructure Projects (NSIPs), leveraging GIS applications, spatial data analysis and dashboard development to support evidence-based decision-making and the preparation of planning documents.",
   
   "Operation Assistant, Internship", "July 2023 - August 2023", "Pacific Infrastructure Limited", "Hong Kong", "Assisted in the transition prior to the HKeToll system (smart mobility initiative for automated toll payments), monitoring CCTV footages for evasions, tracing vehicle owners and preparation of formal correspondence to ensure regulatory compliances.",
   
@@ -89,7 +89,7 @@ tribble(
 ```{r technical-skills, echo=FALSE, results='asis'}
 cat(
   "\\vspace{\\acvSectionContentTopSkip}\n",
-  "\\cvsimpleentry{Technical Proficiency}{Python; R; SQL; ArcGIS Pro; QGIS; Google Earth Engine; SNAP; Git/GitHub; NetLogo; Adobe Photoshop; Illustrator}\n",
+  "\\cvsimpleentry{Technical Proficiency}{Python; R; SQL; ArcGIS Pro; QGIS; Microsoft PowerBI; Google Earth Engine; SNAP; Git/GitHub; NetLogo; Adobe Photoshop; Illustrator; AutoCAD}\n",
   sep = ""
 )
 ```
