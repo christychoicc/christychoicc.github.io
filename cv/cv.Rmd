@@ -3,7 +3,7 @@ name: Chi Chin Christy
 surname: Choi
 position: ""
 pronouns: she/her
-address: 'Portfolio Website: \underline{\href{https://christychoicc.github.io}{christychoicc.github.io}}'
+address: 'Portfolio Website: \underline{\href{https://christychoicc.github.io}{https://christychoicc.github.io}}'
 www: 
 email: "choichichinchristy@gmail.com"
 github: christychoicc
