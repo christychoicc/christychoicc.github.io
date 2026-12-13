@@ -3,8 +3,8 @@ name: Chi Chin Christy
 surname: Choi
 position: ""
 pronouns: she/her
-address: "Right to work: United Kingdom (British citizen) and Hong Kong S.A.R. (permanent residence)"
-www: christychoicc.github.io
+address: 'Portfolio Website: \underline{\href{https://christychoicc.github.io}{christychoicc.github.io}}'
+www: 
 email: "choichichinchristy@gmail.com"
 github: christychoicc
 linkedin: choichichinchristy
@@ -21,7 +21,7 @@ library(vitae)
 
 # About me
 
-A Graduate Transport Planner at Stantec, with expertise in spatial data analytics, GIS and QUANT. I hold an MSc from the Bartlett, University College London and a BSc from the University of Manchester. I am experienced in processing and analysing complex datasets, producing clear visualisation, and translating findings into evidence-based recommendations. I am committed to applying digital urban analytics in navigating complexities and delivering well-informed and inclusive long-term solutions to address challenges.
+A Graduate Transport Planner at Stantec, with expertise in spatial data analytics, GIS and QUANT. I hold an MSc from the Bartlett, University College London and a BSc from the University of Manchester. I am experienced in processing and analysing complex datasets, producing clear visualisation, and translating findings into evidence-based recommendations. I am committed to applying digital analytics in navigating complexities and delivering well-informed and inclusive long-term solutions to address urban and environmental challenges.
 
 # Education
 
@@ -64,7 +64,7 @@ tribble(
 ```{r}
 tribble(
   ~Role, ~Year, ~Company, ~Where, ~Details,
-  "Graduate Transport Planner", "October 2026 - Present", "Stantec", "London, U.K.", "Contribute to transport planning for major infrastructure projects, including Nationally Significant Infrastructure Projects (NSIPs), leveraging GIS applications, spatial data analysis and dashboard development to support evidence-based decision-making and the preparation of planning documents.",
+  "Graduate Transport Planner", "October 2026 - Present", "Stantec", "London, U.K.", "Contributed to the transport planning team on major projects, including Nationally Significant Infrastructure Projects (NSIPs) across construction logistics, traffic and access. Leveraged GIS applications, analysis of complex spatial and operational datasets and PowerBI dashboard development to support evidence-based decision-making and the preparation of planning documents.",
   
   "Operation Assistant, Internship", "July 2023 - August 2023", "Pacific Infrastructure Limited", "Hong Kong", "Assisted in the transition prior to the HKeToll system (smart mobility initiative for automated toll payments), monitoring CCTV footages for evasions, tracing vehicle owners and preparation of formal correspondence to ensure regulatory compliances.",
   
@@ -124,6 +124,6 @@ cat(
 
 ```{r interests, echo=FALSE, results='asis'}
 cat(
-  "\\cvsimpleentry{Interests / Hobbies}{Tennis; Running; Hiking; Pilates; Painting; Baking; Travelling}\n"
+  "\\cvsimpleentry{Interests / Hobbies}{Tennis; Running; Hiking; Travelling}\n"
 )
 ```
