@@ -322,7 +322,7 @@ body.quarto-dark .navbar .bi {
   font-weight: 650;
   line-height: 1.25;
   margin-bottom: 0.55rem;
-  color: #111;
+  color: var(--bs-body-color);
 }
 
 
@@ -334,7 +334,7 @@ body.quarto-dark .navbar .bi {
   font-size: 0.90rem !important;
   font-weight: 400 !important;
   line-height: 1.5 !important;
-  color: #222 !important;
+  color: var(--bs-body-color) !important;
   margin-bottom: 0.7rem;
 }
 
